@@ -1,0 +1,13 @@
+{
+  "fileLocations": [
+    {
+      "URIs": ["s3://weather-station01-bucket/pv_prediction/"]
+    }
+  ],
+  "globalUploadSettings": {
+    "format": "JSON",
+    "delimiter": ",",
+    "textqualifier": "\"",
+    "containsHeader": "false"
+  }
+}
